@@ -1,1 +1,16 @@
 _site/
+
+# macOS directory metadata
+.DS_Store
+
+# Local Jekyll and Bundler files
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/bundle/
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
